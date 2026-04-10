@@ -7,6 +7,6 @@ except FileNotFoundError:
     print("error:the file:'file.txt' was not found.")
 except EOFError:
     print("error:unexpected end of file.")
-except Exception as e:
+except Exception as e:fgjk
     print(f"an error occurred: {e}")
         
